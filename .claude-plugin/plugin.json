@@ -1,0 +1,11 @@
+{
+  "name": "disaster-cushion",
+  "displayName": "Disaster Cushion",
+  "description": "Helps you prepare, in calm times, a personal disaster sheet with Claude: one side for what to do in the moment, one side for what to prepare in advance. Instructions only, no code.",
+  "icon": ".claude-plugin/icon.png",
+  "version": "0.1.0",
+  "author": {
+    "name": "asaame art design"
+  },
+  "license": "Apache-2.0"
+}

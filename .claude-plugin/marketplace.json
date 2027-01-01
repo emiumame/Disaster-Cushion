@@ -1,0 +1,14 @@
+{
+  "name": "disaster-cushion",
+  "owner": {
+    "name": "asaame art design"
+  },
+  "description": "Disaster Cushion: help preparing a personal disaster sheet with Claude.",
+  "plugins": [
+    {
+      "name": "disaster-cushion",
+      "source": "./",
+      "description": "Helps you prepare, in calm times, a personal disaster sheet with Claude: one side for what to do in the moment, one side for what to prepare in advance. Instructions only, no code."
+    }
+  ]
+}
